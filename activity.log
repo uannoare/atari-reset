@@ -661,3 +661,4 @@
 2025-10-12 01:51:24 update schema migration
 2025-12-08 10:21:51 fix edge case
 2025-11-09 19:49:29 add unit tests
+2025-02-24 14:09:56 simplify logic
