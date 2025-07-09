@@ -814,3 +814,4 @@
 2025-02-22 13:37:17 rebuild project
 2025-05-16 06:34:13 cleanup dependencies
 2025-05-09 12:07:34 patch memory leak
+2025-07-09 09:13:44 adjust error messages
